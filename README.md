@@ -1,6 +1,6 @@
 https://www.getoutline.com/
 
-docker-compose up -d
+`docker-compose up -d`
 
 When running locally, the app will be accessible from 
 <ip_address>:300 
